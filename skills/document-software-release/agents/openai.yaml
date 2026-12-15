@@ -1,0 +1,13 @@
+interface:
+  display_name: "Software Documentation & Releases"
+  short_description: "Write and audit project docs, changelogs and upgrade guides"
+  default_prompt: "Use $document-software-release to audit this project's README and release notes against the repository and list any unsupported claims."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+    - "chatgpt"
+    - "codex"
+    - "api"
+    - "atlas"
+  allow_implicit_invocation: true

@@ -1,0 +1,12 @@
+{
+  "name": "saddamalsalfi-release-skills",
+  "description": "Agent skills for software documentation and release preparation.",
+  "owner": {"name": "Saddam Al-Slfi"},
+  "plugins": [
+    {
+      "name": "document-software-release",
+      "source": "./",
+      "description": "Software documentation, changelogs, and upgrade guides."
+    }
+  ]
+}

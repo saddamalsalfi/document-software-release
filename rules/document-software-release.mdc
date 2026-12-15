@@ -1,0 +1,9 @@
+---
+description: Use when auditing software documentation or drafting release notes and upgrade guides.
+alwaysApply: false
+---
+
+For a documentation audit, report evidence and reader impact; do not edit unless asked.
+For release notes, separate published versions from unshipped changes. For upgrades,
+distinguish reverting code from restoring data. Follow the installed
+`document-software-release` skill for the complete workflow and its two references.

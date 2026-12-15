@@ -1,0 +1,7 @@
+{
+  "name": "document-software-release",
+  "version": "0.1.0",
+  "author": {"name": "Saddam Al-Slfi"},
+  "description": "Audit software documentation and draft release or upgrade guides from repository evidence.",
+  "license": "MIT"
+}

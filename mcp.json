@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "document-software-release": {
+      "command": "docker",
+      "args": ["run", "--rm", "-i", "--network=none", "--read-only", "document-software-release:local"]
+    }
+  }
+}

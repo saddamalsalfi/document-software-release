@@ -1,0 +1,8 @@
+**
+!Dockerfile
+!requirements.txt
+!server.py
+!LICENSE
+!skills/
+!skills/document-software-release/
+!skills/document-software-release/**
